@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sığınak: İnternetsiz Hayatta Kalma Rehberi</title>
+<style>
+:root{--bg:#f6f4ef;--fg:#1d1b16;--mut:#5b574c;--card:#fff;--line:#d9d4c7;--acc:#b3261e;--acc2:#1f5f4a;--warn:#fff3cd;--warnl:#a77b00}
+@media(prefers-color-scheme:dark){:root{--bg:#14130f;--fg:#f1eee4;--mut:#b5b0a0;--card:#1f1d17;--line:#3a372d;--acc:#ff6b5e;--acc2:#6fd0ae;--warn:#3a3000;--warnl:#e0b53c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;background:var(--bg);border-bottom:2px solid var(--line);padding:10px 16px;z-index:5}
+.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:960px;margin:auto}
+h1{font-size:1.15rem;margin:0;flex:1;min-width:160px}
+.sos{background:var(--acc);color:#fff;font-weight:700;border-radius:8px;padding:6px 12px;text-decoration:none}
+nav{display:flex;gap:6px;max-width:960px;margin:8px auto 0;overflow-x:auto}
+nav button,.chip{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}
+nav button[aria-current=true]{background:var(--acc2);color:#fff;border-color:var(--acc2)}
+main{max-width:960px;margin:auto;padding:16px}
+input[type=search],input[type=number],select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);width:100%}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.card small{color:var(--mut)}
+.card b{display:block}
+h2{margin:.2em 0}h3{margin:1.2em 0 .3em;color:var(--acc2)}
+li{margin:.35em 0}
+.warn{background:var(--warn);border-left:5px solid var(--warnl);padding:8px 12px;border-radius:6px;margin:10px 0}
+.src{font-size:.85rem;color:var(--mut)}
+.row{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:10px 0}
+label{display:block;font-size:.9rem;color:var(--mut)}
+.out{background:var(--card);border:2px solid var(--acc2);border-radius:10px;padding:12px;margin-top:10px;font-weight:600}
+.back{margin-bottom:8px}
+.disclaimer{font-size:.85rem;color:var(--mut);border-top:1px solid var(--line);margin-top:28px;padding-top:12px}
+@media print{header,.back,button,nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><h1>Sığınak</h1><a class="sos" href="#/acil">Acil: 112</a></div>
+ <nav id="nav" aria-label="Kategoriler"></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+var D=JSON.parse(document.getElementById('data').textContent);
+var app=document.getElementById('app'),nav=document.getElementById('nav');
+var CATS=["Tümü"].concat(Array.from(new Set(D.guides.map(function(g){return g.category}))),["Araçlar","Çanta listesi"]);
+function el(tag,attrs,kids){var e=document.createElement(tag);for(var k in (attrs||{})){if(k==='text')e.textContent=attrs[k];else if(k==='on')for(var ev in attrs.on)e.addEventListener(ev,attrs.on[ev]);else e.setAttribute(k,attrs[k]);}(kids||[]).forEach(function(c){e.appendChild(typeof c==='string'?document.createTextNode(c):c)});return e}
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function norm(s){return s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i')}
+function guideText(g){return norm([g.title,g.summary,g.category].concat(g.sections.map(function(s){return s.heading+' '+s.steps.join(' ')})).join(' '))}
+var index=D.guides.map(function(g){return{g:g,t:guideText(g)}});
+
+function setNav(active){nav.textContent='';CATS.forEach(function(c){var b=el('button',{text:c,on:{click:function(){location.hash='#/k/'+encodeURIComponent(c)}}});if(c===active)b.setAttribute('aria-current','true');nav.appendChild(b)})}
+
+function home(cat){
+ setNav(cat||'Tümü');app.textContent='';
+ var q=el('input',{type:'search',placeholder:'Ara: kanama, su, deprem, çamaşır suyu…','aria-label':'Ara'});
+ var list=el('div',{class:'grid'});
+ function draw(){list.textContent='';var n=norm(q.value.trim());var shown=0;
+  index.forEach(function(x){if(cat&&cat!=='Tümü'&&x.g.category!==cat)return;if(n&&!n.split(/\s+/).every(function(w){return x.t.indexOf(w)>=0}))return;shown++;
+   list.appendChild(el('button',{class:'card',on:{click:function(){location.hash='#/g/'+x.g.id}}},[el('b',{text:x.g.title}),el('small',{text:x.g.category+(x.g.level==='genel'?' · genel bilgi':'')})]))});
+  if(!shown)list.appendChild(el('p',{text:'Sonuç yok.'}))}
+ q.addEventListener('input',draw);app.appendChild(q);app.appendChild(list);app.appendChild(disclaimer());draw()}
+
+function disclaimer(){return el('p',{class:'disclaimer',text:'Bu uygulama bilgilendirme amaçlıdır; eğitimin ve sağlık çalışanının yerini tutmaz. İçerik '+D.checked+' tarihinde ilgili kaynaklarla karşılaştırıldı. "Genel bilgi" etiketli rehberler tek bir resmî kaynağa dayanmaz. Türkiye\'de acil çağrı numarası 112\'dir.'})}
+
+function guide(id){
+ var g=D.guides.filter(function(x){return x.id===id})[0];if(!g){home();return}
+ setNav(g.category);app.textContent='';
+ app.appendChild(el('button',{class:'chip back',text:'← Geri',on:{click:function(){history.length>1?history.back():location.hash='#/'}}}));
+ app.appendChild(el('h2',{text:g.title}));if(g.summary)app.appendChild(el('p',{text:g.summary}));
+ g.warnings.forEach(function(w){app.appendChild(el('div',{class:'warn',text:'Not: '+w}))});
+ if(g.level==='genel')app.appendChild(el('div',{class:'warn',text:'Genel bilgi: tek bir resmî kaynağa dayanmıyor.'}));
+ g.sections.forEach(function(s){app.appendChild(el('h3',{text:s.heading}));var ol=el('ol');s.steps.forEach(function(t){ol.appendChild(el('li',{text:t}))});app.appendChild(ol)});
+ if(g.sources.length){var p=el('p',{class:'src'},['Kaynaklar: ']);g.sources.forEach(function(k,i){var s=D.sources[k];if(!s)return;p.appendChild(document.createTextNode((i?' · ':'')+s[0]+' ('+s[1]+')'))});app.appendChild(p)}
+ app.appendChild(disclaimer());window.scrollTo(0,0)}
+
+function numField(label,id,val,min,max,step){return el('div',{},[el('label',{for:id,text:label}),el('input',{type:'number',id:id,value:val,min:min,max:max,step:step||'any'})])}
+function tools(){
+ setNav('Araçlar');app.textContent='';
+ app.appendChild(el('h2',{text:'Su arıtma: çamaşır suyu dozu'}));
+ app.appendChild(el('p',{class:'src',text:'CDC: %5-9 çamaşır suyunda litre başına 2 damla; %1\'de 10 damla. Bulanık, renkli veya çok soğuk suda iki katı. 30 dakika bekle.'}));
+ var vol=numField('Su miktarı (litre)','vol',1,0.25,200),pct=el('select',{id:'pct'},[el('option',{value:'std',text:'%5-9 (çoğu çamaşır suyu)'}),el('option',{value:'one',text:'%1'})]),
+  dbl=el('input',{type:'checkbox',id:'dbl'}),out=el('div',{class:'out',role:'status','aria-live':'polite'});
+ var r=el('div',{class:'row'},[vol,el('div',{},[el('label',{for:'pct',text:'Çamaşır suyu oranı'}),pct]),el('div',{},[el('label',{for:'dbl',text:'Su bulanık/renkli/çok soğuk'}),dbl])]);
+ function calc(){var v=parseFloat(document.getElementById('vol').value);if(!(v>=0.25&&v<=200)){out.textContent='0,25 ile 200 litre arasında bir değer gir.';return}
+  var d=pct.value==='one'?10:2;if(dbl.checked)d*=2;var drops=Math.ceil(v*d);
+  out.textContent=v+' L için '+drops+' damla. Karıştır, en az 30 dakika bekle. Hafif klor kokusu yoksa dozu bir kez tekrarla ve 15 dakika daha bekle.'}
+ [vol.querySelector('input'),pct,dbl].forEach(function(e){e.addEventListener('input',calc)});
+ app.appendChild(r);app.appendChild(out);calc();
+ app.appendChild(el('p',{class:'warn',text:'Yalnızca kokusuz, katkısız çamaşır suyu. Yakıt, zehirli kimyasal veya radyoaktif madde bulaşmış su bu yöntemlerle güvenli olmaz.'}));
+
+ app.appendChild(el('h2',{text:'Evde ağızdan sıvı çözeltisi (ORS)'}));
+ var lit=numField('Hazırlanacak su (litre)','lit',1,0.25,5),o2=el('div',{class:'out',role:'status','aria-live':'polite'});
+ function c2(){var l=parseFloat(document.getElementById('lit').value);if(!(l>=0.25&&l<=5)){o2.textContent='0,25 ile 5 litre arasında bir değer gir.';return}
+  o2.textContent=l+' L temiz su için: '+(6*l)+' silme çay kaşığı şeker ve '+(0.5*l)+' silme çay kaşığı tuz. Kaynatma, 24 saat sonra yenile.'}
+ lit.querySelector('input').addEventListener('input',c2);app.appendChild(el('div',{class:'row'},[lit]));app.appendChild(o2);c2();
+ app.appendChild(el('p',{class:'warn',text:'Fazla tuz tehlikelidir; silme ölçü kullan. Küçük çocuk ve bebekte alarm belirtilerinde sağlık kuruluşuna git.'}));
+ app.appendChild(disclaimer())}
+
+function kit(){
+ setNav('Çanta listesi');app.textContent='';app.appendChild(el('h2',{text:'Acil durum çantası'}));
+ var saved=store('kit')||{};
+ var ul=el('ul',{style:'list-style:none;padding:0'});
+ D.kit.forEach(function(item,i){var cb=el('input',{type:'checkbox',id:'k'+i});cb.checked=!!saved[i];cb.addEventListener('change',function(){saved[i]=cb.checked;store('kit',saved)});
+  ul.appendChild(el('li',{},[el('label',{for:'k'+i,style:'font-size:1rem;color:inherit'},[cb,' '+item])]))});
+ app.appendChild(ul);app.appendChild(el('button',{class:'chip',text:'Yazdır',on:{click:function(){window.print()}}}));app.appendChild(disclaimer())}
+
+function emergency(){
+ setNav('');app.textContent='';app.appendChild(el('h2',{text:'Önce bunlar'}));
+ var ol=el('ol');['Kendi güvenliğini sağla.','Ağır yaralı, nefes yok, şiddetli kanama: 112 (şebeke yoksa en yakın sağlık, itfaiye ve AFAD noktası, görevli).','Telefon şebekesi yoksa: kısa SMS dene, açık alana çık, düdükle üç kez işaret ver.','Su, CPR, kanama ve deprem rehberleri ana sayfadaki aramayla bulunur.'].forEach(function(t){ol.appendChild(el('li',{text:t}))});
+ app.appendChild(ol);app.appendChild(el('button',{class:'chip',text:'Rehberlere git',on:{click:function(){location.hash='#/'}}}));app.appendChild(disclaimer())}
+
+function route(){var h=location.hash.replace(/^#\/?/,'').split('/');
+ if(h[0]==='g')guide(decodeURIComponent(h[1]||''));
+ else if(h[0]==='k'){var c=decodeURIComponent(h[1]||'');c==='Araçlar'?tools():c==='Çanta listesi'?kit():home(c)}
+ else if(h[0]==='acil')emergency();else home()}
+window.addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "siginak",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "python3 scripts/make_content.py && next build",
+    "tauri": "tauri",
+    "standalone": "python3 scripts/make_content.py && python3 scripts/build_standalone.py",
+    "test": "python3 -m pytest -q tests && cargo test --manifest-path core/Cargo.toml"
+  },
+  "dependencies": {
+    "@protomaps/basemaps": "^5.0.0",
+    "maplibre-gl": "^5.0.0",
+    "next": "^15.0.0",
+    "pmtiles": "^4.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/cli": "^2.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

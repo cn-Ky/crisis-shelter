@@ -1,0 +1,815 @@
+{
+ "checked": "2026-11-30",
+ "sources": {
+  "cdc-water": [
+   "CDC: How to Make Water Safe in an Emergency",
+   "https://cdc.gov/water-emergency/about"
+  ],
+  "cdc-store": [
+   "CDC: Emergency Water Supply",
+   "https://cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+  ],
+  "epa": [
+   "EPA: Emergency Disinfection of Drinking Water",
+   "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water"
+  ],
+  "sodis": [
+   "Wikipedia: Solar water disinfection",
+   "https://en.wikipedia.org/wiki/Solar_water_disinfection"
+  ],
+  "rc-cpr": [
+   "American Red Cross: CPR Steps",
+   "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps"
+  ],
+  "rc-child": [
+   "American Red Cross: Child & Baby CPR",
+   "https://www.redcross.org/take-a-class/cpr/performing-cpr/child-baby-cpr"
+  ],
+  "aha25": [
+   "AHA 2025 güncellemeleri (Family & Friends CPR)",
+   "https://www.heart.org/en/-/media/CPR-Files/Courses-and-Kits/CPR-First-Aid-Anywhere/KJ2004-2025-GL-Update-Family-_-Friends_260407_FINAL.pdf"
+  ],
+  "aha-fa": [
+   "AHA/Kızılhaç 2024 İlk Yardım Kılavuzu özeti",
+   "https://cpr.heart.org/-/media/CPR2-Files/Tools-and-Resources/Training-Updates/2024-Training-Updates/2024Guidelines_on_FA_241106_FINAL.pdf"
+  ],
+  "nhs-burn": [
+   "NHS: Burns and scalds",
+   "https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+  ],
+  "nhs-stroke": [
+   "NHS: Stroke symptoms",
+   "https://www.nhs.uk/conditions/stroke/symptoms"
+  ],
+  "ors": [
+   "Rehydration Project: Homemade ORS",
+   "https://rehydrate.org/solutions/homemade.htm"
+  ],
+  "cdc-power": [
+   "CDC: Power outage safety",
+   "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html"
+  ],
+  "cdc-quake": [
+   "CDC: Stay safe during an earthquake",
+   "https://cdc.gov/earthquakes/safety/stay-safe-during-an-earthquake.html"
+  ]
+ },
+ "guides": [
+  {
+   "id": "cpr-yetiskin",
+   "category": "İlk yardım",
+   "title": "Yetişkinde temel yaşam desteği (CPR)",
+   "summary": "Tepki vermiyor ve normal nefes almıyorsa (ya da yalnızca iç çeker gibi soluyorsa).",
+   "sections": [
+    {
+     "heading": "Adımlar",
+     "steps": [
+      "Ortamın güvenli olduğundan emin ol.",
+      "Omzuna vurup seslen. Nefesine en fazla 10 saniye bak.",
+      "112'yi ara veya birine arat. Varsa otomatik defibrilatör (OED) istet.",
+      "Kişiyi sert, düz zemine sırtüstü yatır.",
+      "İki elini göğsün ortasına koy, dirseklerin düz olsun. En az 5 cm derinliğe, dakikada 100-120 hızla bas. Her basıdan sonra göğüs tamamen yükselsin.",
+      "30 basıdan sonra başı geriye, çeneyi yukarı al, burnu kapat ve her biri yaklaşık 1 saniye süren 2 nefes ver. Yalnızca göğüs yükselecek kadar üfle.",
+      "30 bası + 2 nefes döngüsünü sürdür. OED gelince hemen kullan ve sesli talimatlarını izle. Basılara 10 saniyeden uzun ara verme."
+     ]
+    }
+   ],
+   "sources": [
+    "rc-cpr",
+    "aha25"
+   ],
+   "warnings": [
+    "Uygulamalı ilk yardım eğitiminin yerini tutmaz."
+   ],
+   "level": "kaynakli"
+  },
+  {
+   "id": "cpr-cocuk",
+   "category": "İlk yardım",
+   "title": "Çocuk ve bebekte CPR",
+   "summary": "Tepki yok ve nefes yok (veya yalnızca iç çekme).",
+   "sections": [
+    {
+     "heading": "Ortak",
+     "steps": [
+      "Tepkiye en fazla 10 saniye bak: çocukta omzuna, bebekte ayak tabanına dokunup seslen.",
+      "112'yi arat ve OED istet.",
+      "30 bası + 2 nefes. Hız dakikada 100-120. Her nefes yaklaşık 1 saniye, göğüs yükselmeli."
+     ]
+    },
+    {
+     "heading": "Çocuk",
+     "steps": [
+      "Göğsün ortasına iki el (küçük çocukta tek el), yaklaşık 5 cm derinlik.",
+      "Başı nötr konumun biraz gerisine al."
+     ]
+    },
+    {
+     "heading": "Bebek",
+     "steps": [
+      "Göğsün ortasında, meme çizgisinin hemen altında yan yana iki başparmak; diğer parmaklar göğsü sarar. Yaklaşık 4 cm derinlik.",
+      "Göğsü saramıyorsan veya derinliğe ulaşamıyorsan tek elin topuğunu kullan. İki parmak tekniği artık önerilmiyor.",
+      "Başı nötr konumda tut.",
+      "Yalnızsan yaklaşık 2 dakika (5 döngü) CPR yap, sonra 112'yi ara."
+     ]
+    }
+   ],
+   "sources": [
+    "rc-child",
+    "aha25"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "tikanma",
+   "category": "İlk yardım",
+   "title": "Boğulma (soluk yolu tıkanması)",
+   "summary": "Ağır tıkanma: konuşamıyor, etkili öksüremiyor, nefes alamıyor.",
+   "sections": [
+    {
+     "heading": "Yetişkin ve çocuk",
+     "steps": [
+      "5 kez sırta (kürek kemikleri arasına) vur.",
+      "Ardından 5 kez karından bastırma (Heimlich) yap.",
+      "Cisim çıkana veya kişi tepkisizleşene kadar dönüşümlü sürdür."
+     ]
+    },
+    {
+     "heading": "Bebek",
+     "steps": [
+      "5 sırt vuruşu ve 5 GÖĞÜS basısı (tek elin topuğuyla) dönüşümlü. Bebekte karından bastırma yapma."
+     ]
+    },
+    {
+     "heading": "Tepkisizleşirse",
+     "steps": [
+      "112'yi ara ve CPR'a başla."
+     ]
+    }
+   ],
+   "sources": [
+    "aha25"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "kanama",
+   "category": "İlk yardım",
+   "title": "Şiddetli kanama",
+   "summary": "Hayatı tehdit eden dış kanamada ilk iş doğrudan bası.",
+   "sections": [
+    {
+     "heading": "Bası",
+     "steps": [
+      "112'yi ara.",
+      "Yaranın üzerine temiz bezle güçlü, kesintisiz, doğrudan bası uygula.",
+      "Kanama durduktan sonra basınçlı sargı yardımcı olabilir."
+     ]
+    },
+    {
+     "heading": "Turnike (yalnızca kol/bacak, bası yetmiyorsa)",
+     "steps": [
+      "Kanama durana kadar sık. Hazır ticari turnike tercih edilir.",
+      "Doğaçlama turnike en az 5 cm genişliğinde olmalı.",
+      "Genel uygulama: yaranın 5-7 cm üstüne, eklem üzerine gelmeyecek şekilde koy; saatini yaz; sağlık ekibi gelene kadar gevşetme."
+     ]
+    }
+   ],
+   "sources": [
+    "aha-fa"
+   ],
+   "warnings": [
+    "Turnikenin yeri, saat notu ve gevşetmeme adımı yaygın eğitim bilgisidir; yukarıdaki kaynak özetinde yer almaz."
+   ],
+   "level": "kaynakli"
+  },
+  {
+   "id": "yanik",
+   "category": "İlk yardım",
+   "title": "Yanıklar",
+   "summary": "Önce soğut.",
+   "sections": [
+    {
+     "heading": "Yap",
+     "steps": [
+      "Mümkün olan en kısa sürede (3 saat içinde) serin akan suyla 20 dakika soğut. Akan su yoksa serin şişe suyu veya ıslak havlu kullan.",
+      "Yakındaki takı ve giysileri çıkar; yapışanı çekme.",
+      "Soğuduktan sonra streç filmle gevşekçe ört, uzvun etrafına dolama."
+     ]
+    },
+    {
+     "heading": "Yapma",
+     "steps": [
+      "Krem, yağ, tereyağı, diş macunu sürme.",
+      "Su toplayan kabarcıkları patlatma. Yapışan bant kullanma.",
+      "Çocuğu soğuturken tüm vücudunu üşütme."
+     ]
+    },
+    {
+     "heading": "Acil yardım",
+     "steps": [
+      "Yanık çok büyük veya derinse; yüz, genital bölge veya kalçadaysa; kimyasal ya da elektrik kaynaklıysa 112."
+     ]
+    }
+   ],
+   "sources": [
+    "nhs-burn",
+    "aha-fa"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "hipotermi",
+   "category": "İlk yardım",
+   "title": "Hipotermi (donma tehlikesi)",
+   "summary": "Vücut ısısı 35 °C altı acil durumdur.",
+   "sections": [
+    {
+     "heading": "Yap",
+     "steps": [
+      "Sıcak ortama al, ıslak giysileri çıkar, battaniyelerle yalıt.",
+      "Taşıyamıyorsan yerden yalıt, baş ve boynu ört, kuru yalıtımın dışına rüzgâr kesen naylon veya folyo sar.",
+      "Tepkisi azalmışsa 112."
+     ]
+    },
+    {
+     "heading": "Yapma",
+     "steps": [
+      "Kol ve bacakları ovma, masaj yapma, doğrudan ısı uygulama.",
+      "Orta-ağır hipotermide sıcak duş veya sıcak suya sokma."
+     ]
+    }
+   ],
+   "sources": [
+    "aha-fa",
+    "cdc-power"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "sicak-carpmasi",
+   "category": "İlk yardım",
+   "title": "Sıcak çarpması",
+   "summary": "Sıcakta bilinç değişikliği: kafa karışıklığı, tuhaf davranış, bayılma.",
+   "sections": [
+    {
+     "heading": "Hemen",
+     "steps": [
+      "112'yi ara. Serin yere al, fazla giysileri çıkar.",
+      "Mümkünse boyundan aşağısını serin veya soğuk suya daldır: 15 dakika ya da bilinç düzelene kadar. Başı su üstünde tut, yalnız bırakma.",
+      "Daldıramıyorsan soğuk duş, ıslak soğuk havlu, buz paketi veya ıslatıp yelpazeleme.",
+      "Yutabiliyorsa serin sıvı ver."
+     ]
+    }
+   ],
+   "sources": [
+    "aha-fa"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "nobet",
+   "category": "İlk yardım",
+   "title": "Nöbet",
+   "summary": "Kişiyi tutma, ağzına hiçbir şey koyma.",
+   "sections": [
+    {
+     "heading": "Yap",
+     "steps": [
+      "Yere indir, çevreyi boşalt, yan (derlenme) pozisyonuna getir, yanında kal.",
+      "Süreyi tut."
+     ]
+    },
+    {
+     "heading": "Yapma",
+     "steps": [
+      "Hareketlerini zorla durdurma. Ağzına nesne, yiyecek, sıvı veya ilaç verme."
+     ]
+    },
+    {
+     "heading": "112 ara",
+     "steps": [
+      "İlk nöbetse, 5 dakikayı geçerse, art arda tekrarlarsa, suda olduysa.",
+      "Yaralanma, solunum güçlüğü veya tıkanma varsa; 6 aydan küçük bebek veya gebeyse; 5-10 dakikada kendine gelmezse."
+     ]
+    }
+   ],
+   "sources": [
+    "aha-fa"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "kalp-inme",
+   "category": "İlk yardım",
+   "title": "Kalp krizi şüphesi ve inme",
+   "summary": "Zaman kritik: hemen 112.",
+   "sections": [
+    {
+     "heading": "Göğüs ağrısı (yetişkin)",
+     "steps": [
+      "112'yi ara, kişiyi dinlendir.",
+      "Bilinci açık yetişkin, aspirin alerjisi yoksa ve bir sağlık çalışanı yasaklamadıysa 162-325 mg aspirini çiğneyip yutabilir. En küçük şüphede verme, ekibi bekle."
+     ]
+    },
+    {
+     "heading": "İnme: yüz, kol, konuşma",
+     "steps": [
+      "Yüzün bir yanı sarkıyor mu?",
+      "İki kolunu kaldırıp tutabiliyor mu?",
+      "Konuşması bozuk ya da anlamsız mı?",
+      "Biri bile varsa hemen 112. Belirtiler geçse de yardım al. Başlangıç saatini not et. İnme şüphesinde aspirin verme."
+     ]
+    }
+   ],
+   "sources": [
+    "aha-fa",
+    "nhs-stroke"
+   ],
+   "warnings": [
+    "İnmede aspirin vermeme ve saat notu genel ilk yardım bilgisidir."
+   ],
+   "level": "kaynakli"
+  },
+  {
+   "id": "alerji-yilan",
+   "category": "İlk yardım",
+   "title": "Ağır alerji, yılan ısırığı, kimyasal teması",
+   "summary": "",
+   "sections": [
+    {
+     "heading": "Anafilaksi",
+     "steps": [
+      "Adrenalin oto-enjektörü varsa hemen kullanılmalı (kişiye yardım et).",
+      "112'yi ara."
+     ]
+    },
+    {
+     "heading": "Yılan ısırığı",
+     "steps": [
+      "112'yi ara. Isırılan uzvu hareketsiz tut, kişiyi mümkün olduğunca az hareket ettir.",
+      "Yüzük ve sıkan eşyaları çıkar.",
+      "Kesme, emme, buz, elektrik, turnike veya basınçlı sargı UYGULAMA."
+     ]
+    },
+    {
+     "heading": "Kimyasal",
+     "steps": [
+      "Kirli giysi ve takıları çıkar. Deriyi akan suyla en az 15 dakika yıka.",
+      "Gözü 15 dakika musluk suyuyla yıka; diğer göze bulaştırma."
+     ]
+    }
+   ],
+   "sources": [
+    "aha-fa"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "ishal-ors",
+   "category": "İlk yardım",
+   "title": "İshal ve sıvı kaybı: evde ağızdan sıvı çözeltisi",
+   "summary": "Hazır ORS paketi varsa onu paket talimatıyla kullan.",
+   "sections": [
+    {
+     "heading": "Tarif",
+     "steps": [
+      "1 litre temiz (kaynatılıp soğutulmuş) suya 6 SİLME çay kaşığı şeker ve YARIM silme çay kaşığı tuz. (Kaşık ölçüsü yaklaşık 5 ml.)",
+      "Dikkatli ölç: fazla tuz tehlikelidir. Karışımı kaynatma. 24 saatten sonra yenisini hazırla."
+     ]
+    },
+    {
+     "heading": "Ne kadar",
+     "steps": [
+      "Her sulu dışkıdan sonra: 2 yaş altı 60-125 ml; 2 yaş ve üstü 125-250 ml.",
+      "Yetişkin: iyileşene kadar günde en az 3 litre sıvı.",
+      "Kusarsa 10 dakika bekle, küçük yudumlarla sürdür. Bebeği emzirmeyi sürdür."
+     ]
+    },
+    {
+     "heading": "Tıbbi yardım",
+     "steps": [
+      "Bebeklerde, ağır susuzlukta (uyku hali, içememe, idrar yapmama), kanlı dışkıda, süren kusmada gecikmeden sağlık kuruluşuna başvur.",
+      "İshal ağırlaşırsa veya 3 günü geçerse yardım al."
+     ]
+    }
+   ],
+   "sources": [
+    "ors"
+   ],
+   "warnings": [
+    "Kaynak, WHO değil Rehydration Project'tir. Emzirme ve alarm belirtilerinin bir kısmı genel bilgidir. Böbrek veya kalp hastalarında sıvı miktarı için hekime danışın."
+   ],
+   "level": "kaynakli"
+  },
+  {
+   "id": "su-aritma",
+   "category": "Su",
+   "title": "Suyu içilebilir yapmak",
+   "summary": "Kaynatma ilk tercih. Yakıt, zehirli kimyasal veya radyoaktif madde bulaşmış su kaynatmayla ya da dezenfeksiyonla GÜVENLİ OLMAZ.",
+   "sections": [
+    {
+     "heading": "1. Ön hazırlık",
+     "steps": [
+      "Bulanık suyu dinlendir veya temiz bez, kâğıt havlu ya da kahve filtresinden süz."
+     ]
+    },
+    {
+     "heading": "2. Kaynatma",
+     "steps": [
+      "Fokur fokur en az 1 dakika kaynat. Yüksekte 3 dakika. (CDC eşiği yaklaşık 2000 m; temkinli olmak için 1000 m üstünde 3 dakika uygula.)",
+      "Kapaklı temiz kapta soğut ve sakla."
+     ]
+    },
+    {
+     "heading": "3. Çamaşır suyu (kaynatamıyorsan)",
+     "steps": [
+      "Yalnızca kokusuz, katkısız, etiketinde sodyum hipoklorit oranı yazan ürün.",
+      "%5-9: litre başına 2 damla. %1: litre başına 10 damla.",
+      "Su bulanık, renkli veya çok soğuksa dozu iki katına çıkar.",
+      "Karıştır, en az 30 dakika bekle. Hafif klor kokusu yoksa dozu bir kez tekrarla ve 15 dakika daha bekle."
+     ]
+    },
+    {
+     "heading": "Tentürdiyot %2",
+     "steps": [
+      "Litreye 5 damla (bulanıksa 10), 30 dakika bekle.",
+      "Gebeler, tiroit hastaları ve iyot alerjisi olanlar kullanmasın. Kimse birkaç haftadan uzun süre iyotlu su içmesin."
+     ]
+    },
+    {
+     "heading": "Filtre",
+     "steps": [
+      "Taşınabilir filtreler virüsleri tutmaz; sonrasında dezenfekte et.",
+      "Bakteri için mutlak gözenek 0,3 mikron veya altı; parazit için 1 mikron veya altı.",
+      "Klor ve iyot Cryptosporidium'u öldürmez; klor dioksit doğru kullanılırsa öldürür."
+     ]
+    }
+   ],
+   "sources": [
+    "cdc-water",
+    "epa"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "sodis",
+   "category": "Su",
+   "title": "Güneşle dezenfeksiyon (SODIS)",
+   "summary": "Yakıt ve kimyasal yoksa. Kimyasalları ve ağır metalleri gidermez.",
+   "sections": [
+    {
+     "heading": "Yöntem",
+     "steps": [
+      "Renksiz, şeffaf, en fazla 2 litrelik PET veya cam şişe kullan (polikarbonat olmaz).",
+      "Su berrak olmalı: dolu şişenin arkasından gazete başlığı okunabilmeli.",
+      "Güneşli havada en az 6 saat; bulutlu havada (%50'den fazla bulut) en az 2 gün güneşte yatır.",
+      "Sürekli yağmurda kullanma; yağmur suyu topla ve ayrıca arıt.",
+      "Arıtılan suyu aynı kapalı şişede tut ve bekletmeden tüket."
+     ]
+    }
+   ],
+   "sources": [
+    "sodis"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "su-depolama",
+   "category": "Su",
+   "title": "Su depolama",
+   "summary": "Kişi başı günde en az 3,8 litre; en az 3 gün, mümkünse 2 hafta.",
+   "sections": [
+    {
+     "heading": "Depola",
+     "steps": [
+      "Gebe, hasta, evcil hayvan ve sıcak iklim için fazlasını ayır.",
+      "Gıdaya uygun, sıkı kapanan kap. Daha önce kimyasal konmuş kabı asla kullanma."
+     ]
+    },
+    {
+     "heading": "Kabı temizle",
+     "steps": [
+      "Sabunla yıka. 1 litre suya 1 çay kaşığı (yaklaşık 5 ml) %5-9 kokusuz çamaşır suyu karıştır.",
+      "Tüm iç yüzeye değecek şekilde çalkala, en az 30 saniye beklet, dök, havada kurut."
+     ]
+    },
+    {
+     "heading": "Yenile",
+     "steps": [
+      "Doldurduğun musluk suyunu 6 ayda bir değiştir; kabın üstüne tarih yaz. Hazır suda son kullanma tarihine uy."
+     ]
+    }
+   ],
+   "sources": [
+    "cdc-store"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "gida",
+   "category": "Gıda",
+   "title": "Elektrik kesintisinde gıda ve ilaç güvenliği",
+   "summary": "Kapıları kapalı tut.",
+   "sections": [
+    {
+     "heading": "Süreler",
+     "steps": [
+      "Buzdolabı: en fazla 4 saat.",
+      "Dolu derin dondurucu: yaklaşık 48 saat; yarı dolu: yaklaşık 24 saat."
+     ]
+    },
+    {
+     "heading": "Karar",
+     "steps": [
+      "4 saati aşan kesintide buzdolabındaki bozulabilir gıdaları at.",
+      "Dondurucudaki buz kristalli ve buzdolabı kadar soğuk gıda yeniden dondurulabilir veya pişirilebilir.",
+      "Tadarak kontrol etme."
+     ]
+    },
+    {
+     "heading": "Soğukta saklanan ilaç",
+     "steps": [
+      "Kesinti 1 gün veya daha uzunsa, etiket aksini söylemedikçe yenile.",
+      "Hayati ilaçsa yenisi gelene kadar kullan ve en kısa sürede değiştir. Planını önceden hekim veya eczacıyla yap."
+     ]
+    }
+   ],
+   "sources": [
+    "cdc-power"
+   ],
+   "warnings": [],
+   "level": "kaynakli"
+  },
+  {
+   "id": "stok",
+   "category": "Gıda",
+   "title": "Uzun süreli gıda stoğu ve yabani gıda",
+   "summary": "",
+   "sections": [
+    {
+     "heading": "Stok",
+     "steps": [
+      "Pişirmeden yenebilen konserve, kuru meyve, kuruyemiş, bisküvi.",
+      "Az su ve yakıt isteyen: bulgur, mercimek, yulaf, makarna, pirinç.",
+      "Bebek maması, özel diyet gıdaları, evcil hayvan maması, elle açacak.",
+      "Evde yediğin şeyleri stokla; eskiden yeniye tüket (ilk giren ilk çıkar)."
+     ]
+    },
+    {
+     "heading": "Yabani gıda",
+     "steps": [
+      "Kesin tanımadığın hiçbir mantarı ve bitkiyi yeme. Bir uygulama veya fotoğrafla tanımlamaya güvenme.",
+      "Şişmiş, sızdıran veya paslı konserveyi tatmadan at."
+     ]
+    }
+   ],
+   "sources": [],
+   "warnings": [],
+   "level": "genel"
+  },
+  {
+   "id": "karbonmonoksit",
+   "category": "Enerji ve ısınma",
+   "title": "Karbonmonoksit: sessiz tehlike",
+   "summary": "Gaz renksiz ve kokusuzdur.",
+   "sections": [
+    {
+     "heading": "Kurallar",
+     "steps": [
+      "Jeneratör ve benzinli motorları ev, bodrum, garaj gibi kapalı alanda ASLA çalıştırma; kapı pencere açık olsa bile.",
+      "Jeneratörü kapı, pencere ve havalandırmadan en az 6 metre uzakta tut.",
+      "Mangal, kamp ocağı ve kömürle içeride ısınma.",
+      "Pilli CO dedektörü bulundur."
+     ]
+    },
+    {
+     "heading": "Belirtiler",
+     "steps": [
+      "Baş ağrısı, baş dönmesi, halsizlik, bulantı, kusma, göğüs ağrısı, bilinç bulanıklığı.",
+      "Hemen temiz havaya çık, sonra 112'yi ara. Uyuyanlar belirti göstermeden ölebilir."
+     ]
+    }
+   ],
+   "sources": [
+    "cdc-power"
+   ],
+   "warnings": [
+    "Mangal ve kamp ocağı uyarısı genel güvenlik bilgisidir."
+   ],
+   "level": "kaynakli"
+  },
+  {
+   "id": "enerji",
+   "category": "Enerji ve ısınma",
+   "title": "Enerji, aydınlatma, ısınma",
+   "summary": "",
+   "sections": [
+    {
+     "heading": "Güç",
+     "steps": [
+      "Önceliği sıraya koy: tıbbi cihaz, haberleşme, ışık, harita.",
+      "Dolu powerbank ve araç şarj kablosu bulundur. Güneş panelini kesintiden önce dene.",
+      "Telefonda uçak modu ve düşük güç modu; GPS'i yalnızca gerektiğinde aç.",
+      "Aracı kapalı garajda şarj için çalıştırma."
+     ]
+    },
+    {
+     "heading": "Işık ve ısı",
+     "steps": [
+      "Mum yerine el feneri veya kafa lambası.",
+      "Tek odada toplan, katman katman giyin, yerden yalıtım sağla.",
+      "Ateş yaktıysan başında biri olsun, söndürme suyu hazır dursun."
+     ]
+    }
+   ],
+   "sources": [],
+   "warnings": [],
+   "level": "genel"
+  },
+  {
+   "id": "deprem",
+   "category": "Afet",
+   "title": "Deprem: sırasında ve sonrasında",
+   "summary": "Çök, kapan, tutun.",
+   "sections": [
+    {
+     "heading": "İçerideysen",
+     "steps": [
+      "Sağlam bir masanın altına çök, başını koru, tutun. İçeride kal; camlardan ve düşebilecek eşyalardan uzak dur. Kapı eşiğinde durma.",
+      "Yataktaysan kal, başını yastıkla koru.",
+      "Tekerlekli sandalyedeysen tekerlekleri kilitle, baş ve boynunu koru.",
+      "Asansör kullanma."
+     ]
+    },
+    {
+     "heading": "Dışarıda / araçta / kıyıda",
+     "steps": [
+      "Dışarıda: bina, direk, tel ve gaz hatlarından uzakta açık alanda alçal.",
+      "Araçta: köprü, üst geçit ve tellerden uzakta dur, el frenini çek, içeride kal.",
+      "Kıyıda güçlü sarsıntı 20 saniye veya daha uzun sürerse hemen YÜRÜYEREK yükseğe (30 m) veya 3 km içeriye git."
+     ]
+    },
+    {
+     "heading": "Sonrası",
+     "steps": [
+      "Artçılara hazır ol. Hasarlı binaya girme.",
+      "Gaz kokusu varsa kıvılcım çıkarma, güvenliyse vanayı kapat ve çık.",
+      "Mahsur kalırsan sert veya metal yüzeylere vurarak ses ver."
+     ]
+    }
+   ],
+   "sources": [
+    "cdc-quake"
+   ],
+   "warnings": [
+    "'Sonrası' bölümündeki hasarlı bina ve gaz adımları genel bilgidir. AFAD sayfaları hazırlık sırasında açılamadı; afad.gov.tr yönergeleriyle karşılaştırın."
+   ],
+   "level": "kaynakli"
+  },
+  {
+   "id": "yangin-sel",
+   "category": "Afet",
+   "title": "Yangın, sel, kimyasal olay",
+   "summary": "",
+   "sections": [
+    {
+     "heading": "Yangın",
+     "steps": [
+      "Dumanın altında alçal. Kapıyı açmadan önce elinin tersiyle sıcaklığına bak. Asansör kullanma. Çıktıysan geri dönme."
+     ]
+    },
+    {
+     "heading": "Sel",
+     "steps": [
+      "Yükseğe çık. Sel suyunda yürüme veya araç sürme. Sel suyu değen gıdayı tüketme; elektrikten uzak dur."
+     ]
+    },
+    {
+     "heading": "Kimyasal / radyolojik olay",
+     "steps": [
+      "Resmî talimatı dinle. İçeri gir, kapı pencereyi ve havalandırmayı kapat, pilli radyoyu aç. Tahliye istenirse hemen uy."
+     ]
+    }
+   ],
+   "sources": [],
+   "warnings": [],
+   "level": "genel"
+  },
+  {
+   "id": "iletisim",
+   "category": "İletişim ve yön",
+   "title": "İnternet ve şebeke yokken iletişim",
+   "summary": "",
+   "sections": [
+    {
+     "heading": "Plan (şimdiden yap)",
+     "steps": [
+      "Aileyle iki buluşma noktası belirle: evin yakını ve mahalle dışı.",
+      "Şehir dışından ortak bir irtibat kişisi seç. Numaraları kâğıda yaz.",
+      "'Şu saatlerde şu noktada ol' kuralı koy."
+     ]
+    },
+    {
+     "heading": "Araçlar",
+     "steps": [
+      "Pilli veya kurmalı FM/AM radyo.",
+      "Hat zayıfsa arama yerine kısa SMS dene; görüşmeyi kısa tut.",
+      "Telsiz kullanmadan önce yasal frekans ve cihaz kurallarını öğren. Amatör telsizcilik için eğitim ve belge gerekir.",
+      "Düdük: üçlü işaret yaygın yardım çağrısıdır."
+     ]
+    }
+   ],
+   "sources": [],
+   "warnings": [],
+   "level": "genel"
+  },
+  {
+   "id": "yon",
+   "category": "İletişim ve yön",
+   "title": "GPS olmadan yön bulma",
+   "summary": "Uydu konumu internet istemez, ama alıcı (telefon veya USB GNSS) ve açık gökyüzü ister.",
+   "sections": [
+    {
+     "heading": "GNSS",
+     "steps": [
+      "Telefonların çoğunda GNSS alıcısı vardır; bilgisayarların çoğunda yoktur.",
+      "İnternetsiz ilk konum bulma birkaç dakika veya daha uzun sürebilir. Açık alanda, hareketsiz bekle.",
+      "GNSS sinyali kesilebilir veya yanıltılabilir; kâğıt harita ve pusula bulundur."
+     ]
+    },
+    {
+     "heading": "Doğal yöntemler (kuzey yarımküre)",
+     "steps": [
+      "Güneş kabaca doğuda doğar, öğlen güneyde, batıda batar; mevsime göre sapar.",
+      "Gölge çubuğu: gölge ucunu işaretle, 15-20 dakika sonra tekrar işaretle. İlk işaret yaklaşık batı, ikincisi doğudur.",
+      "Gece Kutup Yıldızı yaklaşık kuzeyi gösterir."
+     ]
+    }
+   ],
+   "sources": [],
+   "warnings": [],
+   "level": "genel"
+  },
+  {
+   "id": "hijyen",
+   "category": "Hijyen ve barınma",
+   "title": "Hijyen, tuvalet, barınma",
+   "summary": "",
+   "sections": [
+    {
+     "heading": "Hijyen",
+     "steps": [
+      "Yemekten önce ve tuvaletten sonra elleri sabunla yıka.",
+      "İçme suyu kabına el veya kirli bardak daldırma."
+     ]
+    },
+    {
+     "heading": "Tuvalet",
+     "steps": [
+      "Şebeke yoksa kapaklı kovaya çift torba geçir; ağzını kapatıp yaşam alanından ayrı tut. Resmî toplama talimatını izle.",
+      "Atıkları su kaynaklarından uzak tut."
+     ]
+    },
+    {
+     "heading": "Barınma",
+     "steps": [
+      "Hasarlı yapıya girme. Dere yatağı, yamaç altı ve devrilebilecek ağaçlardan uzak yer seç.",
+      "Önce yerden yalıtım, sonra rüzgâr ve yağmur koruması."
+     ]
+    }
+   ],
+   "sources": [],
+   "warnings": [],
+   "level": "genel"
+  }
+ ],
+ "kit": [
+  "Su (kişi başı günde en az 3,8 L)",
+  "Bozulmayan gıda",
+  "El feneri ve yedek pil",
+  "Pilli radyo",
+  "İlk yardım çantası",
+  "Düzenli kullanılan ilaçlar ve reçete listesi",
+  "Düdük",
+  "Powerbank ve kablolar",
+  "Kimlik ve belge kopyaları (güvenli, su geçirmez)",
+  "Nakit para",
+  "Mevsime uygun giysi, battaniye",
+  "Hijyen malzemesi",
+  "Kâğıt harita ve pusula",
+  "Aile irtibat kartı",
+  "Elle açacak",
+  "CO dedektörü (evde)"
+ ]
+}
