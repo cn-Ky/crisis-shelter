@@ -1,0 +1,30 @@
+name: release
+on:
+  workflow_dispatch: {}          
+  push: { tags: ["v*"] }         
+permissions: { contents: write } 
+defaults:
+  run: { shell: bash }
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix: { os: [ubuntu-22.04, macos-latest, windows-latest] }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: python3 takma adı (Windows)
+        run: |
+          if ! command -v python3 >/dev/null 2>&1; then
+            cp "$(command -v python)" "$(dirname "$(command -v python)")/python3.exe"
+          fi
+          python3 --version
+      - uses: dtolnay/rust-toolchain@stable
+      - if: matrix.os == 'ubuntu-22.04'
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libudev-dev patchelf
+      - run: npm install
+      - run: pip
